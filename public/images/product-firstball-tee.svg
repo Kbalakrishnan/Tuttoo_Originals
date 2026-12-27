@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1200" width="900" height="1200">
+  <defs>
+    <radialGradient id="studioBg" cx="50%" cy="42%" r="70%">
+      <stop offset="0%" stop-color="#FAF9F5"/>
+      <stop offset="100%" stop-color="#EEEDE7"/>
+    </radialGradient>
+    <linearGradient id="rustFabric" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#BA583E"/>
+      <stop offset="40%" stop-color="#A64B33"/>
+      <stop offset="80%" stop-color="#923F29"/>
+      <stop offset="100%" stop-color="#7E3421"/>
+    </linearGradient>
+    <linearGradient id="sleeveLeft" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#AD5037"/>
+      <stop offset="100%" stop-color="#873824"/>
+    </linearGradient>
+    <linearGradient id="sleeveRight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9E452E"/>
+      <stop offset="100%" stop-color="#7D331F"/>
+    </linearGradient>
+    <filter id="dropShadow" x="-15%" y="-10%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="26" stdDeviation="24" flood-color="#141414" flood-opacity="0.18"/>
+    </filter>
+    <filter id="cottonNoise" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.72" numOctaves="3" result="noise"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 0.04 0"/>
+      <feComposite in2="SourceGraphic" operator="in"/>
+    </filter>
+    <clipPath id="teeClip">
+      <path d="M352 178 C385 215, 515 215, 548 178 L636 218 L792 385 L684 484 L628 418 L634 972 C530 988, 370 988, 266 972 L272 418 L216 484 L108 385 L264 218 Z"/>
+    </clipPath>
+  </defs>
+
+  <rect width="900" height="1200" fill="url(#studioBg)"/>
+
+  <g filter="url(#dropShadow)">
+    <path d="M264 218 L108 385 L216 484 L272 418 Z" fill="url(#sleeveLeft)"/>
+    <path d="M636 218 L792 385 L684 484 L628 418 Z" fill="url(#sleeveRight)"/>
+    <path d="M352 178 C385 215, 515 215, 548 178 L636 218 L628 418 L634 972 C530 988, 370 988, 266 972 L272 418 L264 218 Z" fill="url(#rustFabric)"/>
+
+    <g clip-path="url(#teeClip)" opacity="0.22">
+      <path d="M300 410 Q320 690 296 968" stroke="#531F12" stroke-width="26" fill="none" stroke-linecap="round"/>
+      <path d="M332 450 Q346 700 326 960" stroke="#D57357" stroke-width="14" fill="none"/>
+      <path d="M604 420 Q580 680 606 966" stroke="#4F1C10" stroke-width="30" fill="none"/>
+      <path d="M564 460 Q548 700 572 955" stroke="#C6664B" stroke-width="12" fill="none"/>
+      <line x1="268" y1="948" x2="632" y2="948" stroke="#6E2B1A" stroke-width="1.5" stroke-dasharray="6,4"/>
+    </g>
+
+    <!-- Inside collar -->
+    <path d="M354 179 C390 202, 510 202, 546 179 C520 236, 380 236, 354 179 Z" fill="#6F2B1A"/>
+    <rect x="424" y="210" width="52" height="19" rx="2" fill="#141414" stroke="#D4A853" stroke-opacity="0.6" stroke-width="0.9"/>
+    <text x="450" y="223" text-anchor="middle" font-family="sans-serif" font-size="7" letter-spacing="1.6" fill="#D4A853" font-weight="600">TUTTOO</text>
+
+    <!-- Ribbed collar -->
+    <path d="M342 183 C382 246, 518 246, 558 183 L546 177 C510 232, 390 232, 354 177 Z" fill="#9B432C"/>
+    <path d="M342 183 C382 246, 518 246, 558 183" fill="none" stroke="#C4674C" stroke-width="1.4"/>
+
+    <!-- Distressed Wooden Cricket Bat + Red-Earth Dust Horizon Lines -->
+    <g transform="translate(450, 495)">
+      <!-- Sun / dust arc -->
+      <circle cx="0" cy="-12" r="76" fill="none" stroke="#F7F6F2" stroke-width="1.6" opacity="0.5"/>
+      <path d="M-96 28 Q0 18 96 28" stroke="#141414" stroke-width="2" fill="none" opacity="0.7"/>
+      <path d="M-112 44 Q0 36 112 44" stroke="#F7F6F2" stroke-width="2.2" fill="none" opacity="0.88"/>
+      <path d="M-84 58 Q0 52 84 58" stroke="#141414" stroke-width="1.6" fill="none" opacity="0.65"/>
+      <path d="M-64 72 Q0 68 64 72" stroke="#F7F6F2" stroke-width="1.4" fill="none" opacity="0.65"/>
+
+      <!-- Cricket bat upright slightly tilted -->
+      <g transform="rotate(9)">
+        <!-- Handle grip -->
+        <rect x="-7.5" y="-128" width="15" height="62" rx="4" fill="#141414"/>
+        <line x1="-7" y1="-116" x2="7" y2="-116" stroke="#F7F6F2" stroke-width="1.4" opacity="0.6"/>
+        <line x1="-7" y1="-104" x2="7" y2="-104" stroke="#F7F6F2" stroke-width="1.4" opacity="0.6"/>
+        <line x1="-7" y1="-92" x2="7" y2="-92" stroke="#F7F6F2" stroke-width="1.4" opacity="0.6"/>
+        <line x1="-7" y1="-80" x2="7" y2="-80" stroke="#F7F6F2" stroke-width="1.4" opacity="0.6"/>
+        <!-- Shoulder taper -->
+        <path d="M-7.5 -66 L-24 -44 L-24 66 C-24 74, 24 74, 24 66 L24 -44 L7.5 -66 Z" fill="#F7F6F2" stroke="#141414" stroke-width="2.5"/>
+        <!-- Spine ridge -->
+        <line x1="0" y1="-64" x2="0" y2="66" stroke="#141414" stroke-width="2" opacity="0.55"/>
+        <!-- Distressed grain marks -->
+        <line x1="-14" y1="-20" x2="-8" y2="-14" stroke="#A64B33" stroke-width="1.5" opacity="0.45"/>
+        <line x1="10" y1="10" x2="18" y2="18" stroke="#A64B33" stroke-width="1.5" opacity="0.45"/>
+      </g>
+
+      <!-- Minimal ball dot -->
+      <circle cx="-54" cy="-34" r="9" fill="#141414"/>
+      <path d="M-61 -38 Q-54 -34 -47 -30" stroke="#F7F6F2" stroke-width="1.2" fill="none" stroke-dasharray="2,2"/>
+
+      <text x="0" y="102" text-anchor="middle" fill="#F7F6F2" font-family="sans-serif" font-size="9" letter-spacing="3.5" font-weight="700">FIRST BALL. LAST STAND.</text>
+    </g>
+
+    <path d="M352 178 C385 215, 515 215, 548 178 L636 218 L792 385 L684 484 L628 418 L634 972 C530 988, 370 988, 266 972 L272 418 L216 484 L108 385 L264 218 Z" fill="#fff" filter="url(#cottonNoise)"/>
+  </g>
+</svg>

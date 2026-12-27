@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1200" width="900" height="1200">
+  <defs>
+    <radialGradient id="studioBg" cx="50%" cy="44%" r="72%">
+      <stop offset="0%" stop-color="#FAF9F5"/>
+      <stop offset="100%" stop-color="#EAE8E1"/>
+    </radialGradient>
+    <linearGradient id="mugBody" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1E1E20"/>
+      <stop offset="22%" stop-color="#2D2D30"/>
+      <stop offset="48%" stop-color="#18181A"/>
+      <stop offset="82%" stop-color="#101011"/>
+      <stop offset="100%" stop-color="#1C1C1E"/>
+    </linearGradient>
+    <linearGradient id="mugRim" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#353538"/>
+      <stop offset="50%" stop-color="#1E1E20"/>
+      <stop offset="100%" stop-color="#0D0D0E"/>
+    </linearGradient>
+    <radialGradient id="floorShadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#141414" stop-opacity="0.28"/>
+      <stop offset="65%" stop-color="#141414" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#141414" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="insideGrad" cx="50%" cy="55%" r="55%">
+      <stop offset="0%" stop-color="#0A0A0B"/>
+      <stop offset="100%" stop-color="#232326"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="900" height="1200" fill="url(#studioBg)"/>
+  <line x1="0" y1="840" x2="900" y2="840" stroke="#DDDAD0" stroke-width="1"/>
+
+  <ellipse cx="430" cy="842" rx="235" ry="38" fill="url(#floorShadow)"/>
+  <ellipse cx="418" cy="836" rx="168" ry="20" fill="#141414" opacity="0.22"/>
+
+  <!-- Handle -->
+  <g transform="translate(574, 490)">
+    <path d="M0 10 C118 0, 146 66, 138 148 C130 228, 74 268, -6 254 L-6 210 C54 220, 86 192, 92 142 C98 86, 76 48, 0 54 Z" fill="#18181A"/>
+    <path d="M8 18 C108 10, 132 70, 124 146 C117 216, 68 250, 4 240" fill="none" stroke="#36363A" stroke-width="6" opacity="0.45" stroke-linecap="round"/>
+  </g>
+
+  <!-- Body -->
+  <path d="M242 400 L242 802 C242 830, 326 848, 420 848 C514 848, 598 830, 598 802 L598 400 Z" fill="url(#mugBody)"/>
+  <ellipse cx="420" cy="400" rx="178" ry="30" fill="url(#mugRim)"/>
+  <ellipse cx="420" cy="402" rx="166" ry="24" fill="url(#insideGrad)"/>
+  <rect x="292" y="426" width="58" height="398" fill="#FFFFFF" opacity="0.035"/>
+  <rect x="304" y="428" width="16" height="394" fill="#FFFFFF" opacity="0.055"/>
+
+  <!-- Distressed Chalk-White Geometric Throne Motif -->
+  <g transform="translate(418, 622)" stroke="#F2EFE7" fill="none" stroke-linecap="square" stroke-linejoin="miter">
+    <!-- Outer architectural frame -->
+    <polygon points="0,-102 68,-70 68,62 -68,62 -68,-70" stroke-width="1.2" opacity="0.35"/>
+    <!-- High-back geometric throne silhouette -->
+    <path d="M-38 -72 L0 -96 L38 -72 L44 6 L64 6 L64 54 L-64 54 L-64 6 L-44 6 Z" stroke-width="2.6"/>
+    <!-- Crown spire triangles -->
+    <polygon points="-18,-62 0,-80 18,-62" fill="#F2EFE7" opacity="0.18"/>
+    <line x1="0" y1="-80" x2="0" y2="12" stroke-width="1.6" opacity="0.7"/>
+    <!-- Tufted backrest geometric diamonds -->
+    <polygon points="0,-42 18,-22 0,-2 -18,-22" stroke-width="1.8"/>
+    <!-- Armrest blocks -->
+    <rect x="-64" y="6" width="22" height="48" stroke-width="2.2"/>
+    <rect x="42" y="6" width="22" height="48" stroke-width="2.2"/>
+    <!-- Seat plinth -->
+    <line x1="-42" y1="24" x2="42" y2="24" stroke-width="2.4"/>
+    <line x1="-42" y1="38" x2="42" y2="38" stroke-width="1.2" opacity="0.6"/>
+    <!-- Stepped pedestal base -->
+    <line x1="-78" y1="68" x2="78" y2="68" stroke-width="1.6" opacity="0.75"/>
+    <!-- Gold subtle accent dot -->
+    <circle cx="0" cy="-22" r="3" fill="#D4A853" stroke="none"/>
+
+    <text x="0" y="96" text-anchor="middle" stroke="none" fill="#F2EFE7" font-family="sans-serif" font-size="8.2" letter-spacing="3.2" font-weight="600">BHAIYYA ENERGY ONLY</text>
+  </g>
+</svg>

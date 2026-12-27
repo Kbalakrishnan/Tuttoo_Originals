@@ -1,0 +1,95 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-cream: #FFFFFF;
+  --color-surface: #F5F5F5;
+  --color-charcoal: #141414;
+  --color-ink: #111111;
+  --color-muted: #5A5A5A;
+  --color-gold: var(--campaign-accent, #D4A853);
+  --color-gold-deep: var(--campaign-accent-deep, #B48A34);
+  --color-rust: #D91E2A;
+  --color-crimson: #D91E2A;
+  --color-border-soft: rgba(20, 20, 20, 0.12);
+
+  --font-display: var(--font-uniqlo-display), "Helvetica Neue", "Noto Sans", Arial, sans-serif;
+  --font-editorial: var(--font-uniqlo-display), "Helvetica Neue", "Noto Sans", Arial, sans-serif;
+  --font-sans: var(--font-uniqlo-sans), "Helvetica Neue", "Noto Sans", Arial, sans-serif;
+}
+
+@layer base {
+  html {
+    background-color: var(--color-cream);
+    color: #111111;
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  body {
+    background-color: var(--color-cream);
+    color: #111111;
+    font-family: var(--font-sans);
+    overflow-x: hidden;
+  }
+
+  ::selection {
+    background-color: var(--campaign-accent, #D4A853);
+    color: #141414;
+  }
+
+  :focus-visible {
+    outline: 2px solid #D4A853;
+    outline-offset: 2px;
+  }
+}
+
+/* Subtle cinema 35mm film-grain texture overlay */
+.film-grain {
+  position: relative;
+}
+
+.film-grain::after {
+  content: "";
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+  opacity: 0.045;
+  mix-blend-mode: overlay;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 240 240' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.88' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  background-size: 200px 200px;
+}
+
+/* Editorial ticker marquee */
+@keyframes tuttoo-marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.marquee-track {
+  display: flex;
+  width: max-content;
+  animation: tuttoo-marquee 30s linear infinite;
+}
+
+.marquee-container:hover .marquee-track {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .marquee-track {
+    animation: none;
+  }
+}
+
+/* Thin scrollbar styling */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

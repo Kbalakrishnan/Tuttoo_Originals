@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1200" width="900" height="1200">
+  <defs>
+    <radialGradient id="studioBg" cx="50%" cy="44%" r="72%">
+      <stop offset="0%" stop-color="#FAF9F5"/>
+      <stop offset="100%" stop-color="#EAE8E1"/>
+    </radialGradient>
+    <linearGradient id="mugBody" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1E1E20"/>
+      <stop offset="22%" stop-color="#2D2D30"/>
+      <stop offset="48%" stop-color="#18181A"/>
+      <stop offset="82%" stop-color="#101011"/>
+      <stop offset="100%" stop-color="#1C1C1E"/>
+    </linearGradient>
+    <linearGradient id="mugRim" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#353538"/>
+      <stop offset="50%" stop-color="#1E1E20"/>
+      <stop offset="100%" stop-color="#0D0D0E"/>
+    </linearGradient>
+    <linearGradient id="goldFoil" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ECC97A"/>
+      <stop offset="48%" stop-color="#D4A853"/>
+      <stop offset="100%" stop-color="#AC8334"/>
+    </linearGradient>
+    <radialGradient id="floorShadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#141414" stop-opacity="0.28"/>
+      <stop offset="65%" stop-color="#141414" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#141414" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="insideGrad" cx="50%" cy="55%" r="55%">
+      <stop offset="0%" stop-color="#0A0A0B"/>
+      <stop offset="100%" stop-color="#232326"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Studio backdrop -->
+  <rect width="900" height="1200" fill="url(#studioBg)"/>
+  <!-- Subtle horizon line -->
+  <line x1="0" y1="840" x2="900" y2="840" stroke="#DDDAD0" stroke-width="1"/>
+
+  <!-- Soft contact shadow -->
+  <ellipse cx="430" cy="842" rx="235" ry="38" fill="url(#floorShadow)"/>
+  <ellipse cx="418" cy="836" rx="168" ry="20" fill="#141414" opacity="0.22"/>
+
+  <!-- Ceramic Handle -->
+  <g transform="translate(574, 490)">
+    <path d="M0 10 C118 0, 146 66, 138 148 C130 228, 74 268, -6 254 L-6 210 C54 220, 86 192, 92 142 C98 86, 76 48, 0 54 Z" fill="#18181A"/>
+    <path d="M8 18 C108 10, 132 70, 124 146 C117 216, 68 250, 4 240" fill="none" stroke="#36363A" stroke-width="6" opacity="0.45" stroke-linecap="round"/>
+  </g>
+
+  <!-- Mug Cylinder Body -->
+  <path d="M242 400 L242 802 C242 830, 326 848, 420 848 C514 848, 598 830, 598 802 L598 400 Z" fill="url(#mugBody)"/>
+
+  <!-- Top Matte Rim & Inner Wall -->
+  <ellipse cx="420" cy="400" rx="178" ry="30" fill="url(#mugRim)"/>
+  <ellipse cx="420" cy="402" rx="166" ry="24" fill="url(#insideGrad)"/>
+  <path d="M254 402 C254 420, 586 420, 586 402" fill="none" stroke="#3C3C40" stroke-width="2" opacity="0.5"/>
+
+  <!-- Soft specular sheen along left-front -->
+  <rect x="292" y="426" width="58" height="398" fill="#FFFFFF" opacity="0.035"/>
+  <rect x="304" y="428" width="16" height="394" fill="#FFFFFF" opacity="0.055"/>
+
+  <!-- Gold-Line Tea/Coffee Glass Motif wrapped subtly -->
+  <g transform="translate(418, 622)" stroke="url(#goldFoil)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="-76" y="-110" width="152" height="218" stroke-width="1.4" opacity="0.6"/>
+    <!-- Steam -->
+    <path d="M-18 -34 C-26 -54, -8 -62, -14 -80" stroke-width="2"/>
+    <path d="M0 -36 C8 -58, -8 -68, -2 -88" stroke-width="2.2"/>
+    <path d="M18 -34 C26 -52, 10 -62, 16 -78" stroke-width="1.8"/>
+    <!-- Rim -->
+    <ellipse cx="0" cy="-14" rx="38" ry="7.5" stroke-width="2.3"/>
+    <!-- Sides -->
+    <path d="M-38 -14 L-27 64 C-26 71, 26 71, 27 64 L38 -14" stroke-width="2.3"/>
+    <!-- Flutes -->
+    <line x1="-20" y1="-8" x2="-15" y2="63" stroke-width="1.1" opacity="0.75"/>
+    <line x1="-6" y1="-6" x2="-5" y2="65" stroke-width="1.1" opacity="0.75"/>
+    <line x1="8" y1="-6" x2="6" y2="65" stroke-width="1.1" opacity="0.75"/>
+    <line x1="21" y1="-8" x2="16" y2="63" stroke-width="1.1" opacity="0.75"/>
+    <ellipse cx="0" cy="65" rx="26" ry="5" stroke-width="1.5"/>
+    <text x="0" y="92" text-anchor="middle" stroke="none" fill="#D4A853" font-family="sans-serif" font-size="8" letter-spacing="2.8" font-weight="600">PURE MASS • 330ML</text>
+  </g>
+</svg>

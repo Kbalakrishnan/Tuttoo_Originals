@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1200" width="900" height="1200">
+  <defs>
+    <radialGradient id="studioBg" cx="50%" cy="42%" r="70%">
+      <stop offset="0%" stop-color="#FAF9F5"/>
+      <stop offset="100%" stop-color="#EEEDE7"/>
+    </radialGradient>
+    <linearGradient id="blackFabric" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#222224"/>
+      <stop offset="35%" stop-color="#171718"/>
+      <stop offset="70%" stop-color="#131314"/>
+      <stop offset="100%" stop-color="#0E0E0F"/>
+    </linearGradient>
+    <linearGradient id="sleeveLeft" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1D1D1F"/>
+      <stop offset="100%" stop-color="#111112"/>
+    </linearGradient>
+    <linearGradient id="sleeveRight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#19191B"/>
+      <stop offset="100%" stop-color="#0F0F10"/>
+    </linearGradient>
+    <linearGradient id="goldLine" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E5C06F"/>
+      <stop offset="50%" stop-color="#D4A853"/>
+      <stop offset="100%" stop-color="#B88E3C"/>
+    </linearGradient>
+    <filter id="dropShadow" x="-15%" y="-10%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="26" stdDeviation="24" flood-color="#141414" flood-opacity="0.18"/>
+    </filter>
+    <filter id="cottonNoise" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.75" numOctaves="3" result="noise"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 0.035 0"/>
+      <feComposite in2="SourceGraphic" operator="in"/>
+    </filter>
+    <clipPath id="teeClip">
+      <path d="M352 178 C385 215, 515 215, 548 178 L636 218 L792 385 L684 484 L628 418 L634 972 C530 988, 370 988, 266 972 L272 418 L216 484 L108 385 L264 218 Z"/>
+    </clipPath>
+  </defs>
+
+  <!-- Studio backdrop -->
+  <rect width="900" height="1200" fill="url(#studioBg)"/>
+
+  <!-- Oversized Tee silhouette -->
+  <g filter="url(#dropShadow)">
+    <!-- Left sleeve -->
+    <path d="M264 218 L108 385 L216 484 L272 418 Z" fill="url(#sleeveLeft)"/>
+    <!-- Right sleeve -->
+    <path d="M636 218 L792 385 L684 484 L628 418 Z" fill="url(#sleeveRight)"/>
+    <!-- Torso -->
+    <path d="M352 178 C385 215, 515 215, 548 178 L636 218 L628 418 L634 972 C530 988, 370 988, 266 972 L272 418 L264 218 Z" fill="url(#blackFabric)"/>
+
+    <!-- Realistic drape folds -->
+    <g clip-path="url(#teeClip)" opacity="0.22">
+      <path d="M300 410 Q320 690 296 968" stroke="#000" stroke-width="26" fill="none" stroke-linecap="round"/>
+      <path d="M332 450 Q346 700 326 960" stroke="#363638" stroke-width="14" fill="none"/>
+      <path d="M604 420 Q580 680 606 966" stroke="#000" stroke-width="30" fill="none"/>
+      <path d="M564 460 Q548 700 572 955" stroke="#2D2D30" stroke-width="12" fill="none"/>
+      <path d="M266 226 L278 416" stroke="#080809" stroke-width="5" fill="none"/>
+      <path d="M634 226 L622 416" stroke="#080809" stroke-width="5" fill="none"/>
+      <!-- Hem stitching -->
+      <line x1="268" y1="948" x2="632" y2="948" stroke="#3A3A3D" stroke-width="1.5" stroke-dasharray="6,4"/>
+    </g>
+
+    <!-- Inside collar back -->
+    <path d="M354 179 C390 202, 510 202, 546 179 C520 236, 380 236, 354 179 Z" fill="#0B0B0C"/>
+    <!-- Woven neck label -->
+    <rect x="424" y="210" width="52" height="19" rx="2" fill="#1E1E1F" stroke="#D4A853" stroke-opacity="0.55" stroke-width="0.9"/>
+    <text x="450" y="223" text-anchor="middle" font-family="sans-serif" font-size="7" letter-spacing="1.6" fill="#D4A853" font-weight="600">TUTTOO</text>
+
+    <!-- Ribbed crewneck collar -->
+    <path d="M342 183 C382 246, 518 246, 558 183 L546 177 C510 232, 390 232, 354 177 Z" fill="#1D1D1F"/>
+    <path d="M342 183 C382 246, 518 246, 558 183" fill="none" stroke="#343436" stroke-width="1.5"/>
+
+    <!-- Minimalist Gold-Line Fluted Tea/Coffee Glass Artwork -->
+    <g transform="translate(450, 495)" stroke="url(#goldLine)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <!-- Thin editorial frame -->
+      <rect x="-86" y="-120" width="172" height="236" stroke-width="1.4" opacity="0.65"/>
+      <rect x="-78" y="-112" width="156" height="220" stroke-width="0.7" opacity="0.35"/>
+
+      <!-- Delicate curling steam lines -->
+      <path d="M-20 -36 C-28 -56, -8 -66, -16 -84" stroke-width="2"/>
+      <path d="M0 -38 C8 -60, -10 -70, -2 -92" stroke-width="2.2"/>
+      <path d="M22 -36 C30 -54, 12 -64, 20 -82" stroke-width="1.8"/>
+
+      <!-- Rim ellipse -->
+      <ellipse cx="0" cy="-16" rx="40" ry="8" stroke-width="2.4"/>
+      <!-- Froth / liquid line -->
+      <path d="M-36 -2 Q0 8 36 -2" stroke-width="1.5" stroke-dasharray="3,2" opacity="0.85"/>
+
+      <!-- Fluted glass sides -->
+      <path d="M-40 -16 L-29 66 C-28 73, 28 73, 29 66 L40 -16" stroke-width="2.4"/>
+      <!-- Vertical flutes -->
+      <line x1="-22" y1="-10" x2="-16" y2="66" stroke-width="1.1" opacity="0.75"/>
+      <line x1="-7" y1="-8" x2="-5" y2="68" stroke-width="1.1" opacity="0.75"/>
+      <line x1="8" y1="-8" x2="6" y2="68" stroke-width="1.1" opacity="0.75"/>
+      <line x1="23" y1="-10" x2="17" y2="66" stroke-width="1.1" opacity="0.75"/>
+
+      <!-- Heavy tumbler base -->
+      <path d="M-28 52 Q0 60 28 52" stroke-width="1.2" opacity="0.6"/>
+      <ellipse cx="0" cy="67" rx="28" ry="5.5" stroke-width="1.6"/>
+
+      <!-- Subtle geometric base mark -->
+      <line x1="-44" y1="88" x2="44" y2="88" stroke-width="1" opacity="0.5"/>
+      <text x="0" y="102" text-anchor="middle" stroke="none" fill="#D4A853" font-family="sans-serif" font-size="8.5" letter-spacing="3.2" font-weight="600" opacity="0.9">PURE MASS • NO FILTER</text>
+    </g>
+
+    <!-- Cotton grain overlay -->
+    <path d="M352 178 C385 215, 515 215, 548 178 L636 218 L792 385 L684 484 L628 418 L634 972 C530 988, 370 988, 266 972 L272 418 L216 484 L108 385 L264 218 Z" fill="#fff" filter="url(#cottonNoise)"/>
+  </g>
+</svg>
